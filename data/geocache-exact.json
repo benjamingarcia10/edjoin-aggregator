@@ -1672,6 +1672,7 @@
 "14713 weedpatch hwy.|bakersfield|93307":{"lat":35.229643145498,"lon":-118.914377274723,"precision":"address"},
 "14901 s. inglewood ave.|lawndale|90260":null,
 "14983 rd. 208|porterville|93257":{"lat":36.060695905002,"lon":-119.107546525298,"precision":"address"},
+"14983 road 208|porterville|93257":{"lat":36.060695374704,"lon":-119.107547002564,"precision":"address"},
 "15110 california ave.|paramount|90723":{"lat":33.896248696477,"lon":-118.15867443776,"precision":"address"},
 "15218 w whitesbridge ave|kerman|93630":{"lat":36.734956277543,"lon":-120.062970126897,"precision":"address"},
 "15250 avenue of science|san diego|92128":{"lat":32.992231345462,"lon":-117.081229647396,"precision":"address"},
