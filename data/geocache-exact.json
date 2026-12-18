@@ -997,6 +997,7 @@
 "2130 e. fourth street #200|santa ana|92705":{"lat":33.748065859552,"lon":-117.836918514002,"precision":"address"},
 "2131 tustin ave|orange|92627":{"lat":33.642669862694,"lon":-117.900275762444,"precision":"address"},
 "2150 pickwick dr. #304|camarillo|93010":{"lat":34.222244977891,"lon":-119.039446375344,"precision":"address"},
+"2160 west adams blvd|los angeles|90018":{"lat":34.032606113544,"lon":-118.31416569431,"precision":"address"},
 "2181 el camino real, suite 302|oceanside|92054":{"lat":33.187683678541,"lon":-117.328430499058,"precision":"address"},
 "2200 eureka way|redding|96001":{"lat":40.586665589678,"lon":-122.40344058089,"precision":"address"},
 "2201 amapola ct, at switzer learning center|torrance|90501":{"lat":33.844498922822,"lon":-118.322922618466,"precision":"address"},
